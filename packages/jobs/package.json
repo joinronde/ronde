@@ -16,12 +16,12 @@
   "devDependencies": {
     "@ronde/config": "workspace:*",
     "typescript": "~5.9.3",
-    "vitest": "^5.1.1",
+    "vitest": "^5.1.2",
     "dotenv": "^18.0.10",
     "pg": "^8.23.0",
     "@types/pg": "^8.23.1"
   },
   "dependencies": {
-    "pg-boss": "^12.38.2"
+    "pg-boss": "^12.40.0"
   }
 }
