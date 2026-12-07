@@ -13,25 +13,25 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@better-auth/sso": "1.7.26",
+    "@better-auth/sso": "1.7.29",
     "@ronde/connectors": "workspace:*",
     "@ronde/core": "workspace:*",
     "@ronde/db": "workspace:*",
     "@ronde/editions": "workspace:*",
     "@ronde/i18n": "workspace:*",
     "@ronde/module-sdk": "workspace:*",
-    "better-auth": "1.7.26",
+    "better-auth": "1.7.29",
     "fflate": "0.8.3",
-    "jose": "6.2.18",
-    "ldapts": "9.3.1",
+    "jose": "6.2.19",
+    "ldapts": "9.3.6",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@ronde/config": "workspace:*",
     "@types/ldapjs": "^3.0.6",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "ldapjs": "3.0.7",
     "typescript": "~5.9.3",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
