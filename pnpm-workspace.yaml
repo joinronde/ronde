@@ -11,8 +11,8 @@ onlyBuiltDependencies:
 
 # Every Tiptap package at the editor's version (the React binding's optional menus would otherwise float ahead)
 overrides:
-  "@tiptap/extension-bubble-menu": 3.31.3
-  "@tiptap/extension-floating-menu": 3.31.3
+  "@tiptap/extension-bubble-menu": 3.35.0
+  "@tiptap/extension-floating-menu": 3.35.0
   # Pulled in by Better Auth for MySQL, which Ronde does not use: kept at a version without known flaws
   mysql2: 3.24.4
   # Advisories on transitive dependencies that their parents' ranges kept on the flawed versions (pnpm audit, Nov 2026):
