@@ -34,6 +34,9 @@ updates:
       # semantic-release 26 needs a newer Node than the one Dependabot runs: its update fails every week
       - dependency-name: semantic-release
         update-types: ["version-update:semver-major"]
+      # DiceBear 10 drops createAvatar and @dicebear/collection: the faces (packages/ui) need a migration by hand
+      - dependency-name: "@dicebear/*"
+        update-types: ["version-update:semver-major"]
     groups:
       security:
         applies-to: security-updates
