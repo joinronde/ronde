@@ -15,7 +15,7 @@
     "generate": "node scripts/generate.mjs"
   },
   "dependencies": {
-    "next-intl": "^4.17.2"
+    "next-intl": "^4.17.5"
   },
   "devDependencies": {
     "@formatjs/icu-messageformat-parser": "^3.5.23",

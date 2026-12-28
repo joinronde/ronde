@@ -13,17 +13,17 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@better-auth/sso": "1.7.30",
+    "@better-auth/sso": "1.7.32",
     "@ronde/connectors": "workspace:*",
     "@ronde/core": "workspace:*",
     "@ronde/db": "workspace:*",
     "@ronde/editions": "workspace:*",
     "@ronde/i18n": "workspace:*",
     "@ronde/module-sdk": "workspace:*",
-    "better-auth": "1.7.30",
+    "better-auth": "1.7.32",
     "fflate": "0.8.4",
     "jose": "6.3.1",
-    "ldapts": "9.3.6",
+    "ldapts": "9.3.11",
     "zod": "^4.6.7"
   },
   "devDependencies": {
